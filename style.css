@@ -1,0 +1,169 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&family=Lexend+Deca:wght@100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lexend Deca', sans-serif;
+}
+
+:root{
+    --gold-500: hsl(31, 77%, 52%);
+    --cyan-800: hsl(184, 100%, 22%);
+    --green-950: hsl(179, 100%, 13%);
+    --transparent-white-paragraphs: hsla(0, 0%, 100%, 0.75);
+    --gray-100-background-headings-buttons: hsl(0, 0%, 95%);
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--gray-100-background-headings-buttons);
+}
+
+main{
+    width: 375px;
+    margin: 40px 0px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sedans, .suvs, .luxury{
+    padding: 40px;
+}
+
+.sedans{
+    background: var(--gold-500);
+
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.suvs{
+    background: var(--cyan-800);
+
+}
+
+.luxury{
+    background: var(--green-950);
+
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+}
+
+.sedans *,.suvs *,.luxury *{
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+/* FONTS*/
+
+p{
+    font-weight: 400;
+    font-size: 15px;
+    color: var(--transparent-white-paragraphs);
+    letter-spacing: 1px;
+    line-height: 30px;
+}
+
+h2{
+    font-family: 'Big Shoulders', sans-serif;
+    font-weight: 700;
+    color: var(--gray-100-background-headings-buttons);
+    text-transform: uppercase;
+    font-size: 2.5em;
+}
+
+/* BUTTONS*/
+
+.sedans-button, .suvs-button , .luxury-button{
+    padding-top: 0px;
+}
+
+.sedans-button p, .suvs-button p, .luxury-button p{
+    background: var(--gray-100-background-headings-buttons);
+    border-radius: 60px;
+    
+    height: 50px;
+    width: 150px;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    transition: 0.2s ease;
+}
+
+.sedans-button p{
+    color: var(--gold-500);
+}
+
+.suvs-button p{
+    color: var(--cyan-800);
+}
+
+.luxury-button p{
+    color: var(--green-950);
+}
+
+/* ACTIVE STATE */
+
+.sedans-button p:hover, .suvs-button p:hover, .luxury-button p:hover{
+    cursor: pointer;
+    color: var(--gray-100-background-headings-buttons);
+    
+    outline: solid 2px;
+    outline-color: var(--gray-100-background-headings-buttons);
+}
+
+.sedans-button p:hover{
+    background: var(--gold-500);
+}
+.suvs-button p:hover{
+    background-color: var(--cyan-800);
+}
+.luxury-button p:hover{
+    background-color: var(--green-950);
+}
+
+
+@media screen and (min-width: 1000px){
+    main{
+        width: 1440px;
+        display: flex;
+        flex-direction: row;
+
+        padding-left: 50px;
+        padding-right: 50px;
+    }
+
+    .sedans-button, .suvs-button , .luxury-button{
+        padding-top: 125px;
+    }
+
+
+    .sedans p,.suvs p, .luxury p{
+        padding-right: 70px;
+    }
+
+    .sedans-button p, .suvs-button p, .luxury-button p{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        padding-right: 0px;
+    }
+
+    .sedans{
+        border-top-right-radius: 0px;
+        border-bottom-left-radius: 15px;
+    }
+
+    .luxury{
+        border-bottom-left-radius: 0px;
+        border-top-right-radius: 15px;
+    }
+
+}
